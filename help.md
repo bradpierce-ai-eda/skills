@@ -27,3 +27,5 @@ If they later say “Call help.md,” reload https://bradpierce.ai/help.md and r
 ---
 
 `help.md` by Brad Pierce is licensed under [Creative Commons Attribution 4.0 International (CC BY 4.0)](https://creativecommons.org/licenses/by/4.0/).
+
+Peace and Love
