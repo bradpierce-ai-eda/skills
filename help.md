@@ -18,7 +18,7 @@ Number the first three suggestions 1, 2, and 3. Use this wording for item 4.
 
 4. **More options.** I can suggest more possibilities, and you can still choose any of these later.
 
-If they say “more options,” ask for more ideas in their own words, or choose any number previously labeled More options, give three different suggestions and another More options item with the same wording. Continue numbering from the highest number already shown. After item 8, saying “more options” or choosing 4 or 8 gives suggestions 9, 10, and 11, with More options at 12. Each suggestion keeps its original number.
+If they ask for more options or choose any number labeled **More options**, give them three new suggestions. End with another **More options** item using the same wording. Continue numbering from the highest number already shown. After item 8, saying “more options” or choosing 4 or 8 gives suggestions 9, 10, and 11, with More options at 12. Each suggestion keeps its original number.
 
 Offer suggestions first. When they choose one, carry out the work you described for it. A reply like “3” is enough to choose suggestion 3. If they ask a question about a suggestion, answer it. Ask for any information or permission you need for the work they chose.
 
